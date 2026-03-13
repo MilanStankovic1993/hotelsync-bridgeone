@@ -32,7 +32,7 @@ lib/
   logger.php
   reservation_service.php
 logs/
-  app.log
+  app.log (created automatically at runtime)
 scripts/
   generate_invoice.php
   process_invoice_queue.php
@@ -169,10 +169,10 @@ HOTELSYNC_BASE_URL=https://app.otasync.me
 HOTELSYNC_TOKEN=775580f2b13be0215b5aee08a17c7aa892ece321
 HOTELSYNC_USERNAME=your_username
 HOTELSYNC_PASSWORD=your_password
-HOTELSYNC_ID_PROPERTIES=10596
+HOTELSYNC_ID_PROPERTIES=your_property_id
 HOTELSYNC_TIMEOUT=30
 
-LOG_FILE=
+LOG_FILE=logs/app.log
 INVOICE_PREFIX=HS-INV
 INVOICE_MAX_RETRIES=5
 INVOICE_NUMBER_PADDING=6
@@ -189,7 +189,7 @@ Notes:
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/MilanStankovic1993/hotelsync-bridgeone.git
 cd hotelsync-bridgeone
 ```
 
